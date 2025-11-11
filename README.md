@@ -20,7 +20,7 @@ Start the application:
 ```bash
 streamlit run main.py
 ```
-Thanks
+Thankssssss
 
 Open your browser and go to the URL shown in your terminal (usually `http://localhost:8501`).
 
